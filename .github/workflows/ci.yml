@@ -28,4 +28,4 @@ jobs:
         
       # Runs a single command using the runners shell
       - name: Dizer olá
-        run: ecoh Hello, world! commit ${{ github.sha }}
+        run: echo Hello, world! commit ${{ github.sha }}
